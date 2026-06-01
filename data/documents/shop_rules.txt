@@ -1,0 +1,36 @@
+Shop Rules for Myanmar Stationary Retail Shop
+
+Purpose
+This document explains the basic operating rules for the stationary shop. Staff should use these rules when handling sales, returns, damaged goods, stock checks, and customer questions.
+
+Daily Sales Rules
+Every sale should be recorded on the same day. The product name, quantity, selling price, and payment method should be entered correctly. If the customer is a walk-in customer and does not give a name or phone number, the customer can be recorded as WALK_IN.
+
+Cash sales should be counted at the end of each day. Mobile payment and bank transfer sales should be checked against transaction messages or bank records. If there is a difference between recorded sales and actual cash or payment records, the issue should be written in the daily note.
+
+Damaged Goods Policy
+Damaged goods should not be sold at the normal selling price. Examples of damaged goods include torn notebooks, wet paper, broken rulers, leaking pens, cracked calculators, damaged packaging, and ink cartridges with broken seals.
+
+When damaged goods are found, staff should separate them from normal stock and write down the product name, product ID if available, quantity, date found, and reason. The shop owner should decide whether to return the item to the supplier, sell it at a discount, use it inside the shop, or write it off as loss.
+
+If the damage was caused by supplier delivery, the supplier should be contacted within 2 days after receiving the goods. Photos should be taken if possible.
+
+Return and Exchange Rules
+Customers can exchange products within 3 days if the item is unused, clean, and in original condition. The customer should bring the receipt or clearly explain the purchase date and product.
+
+Products that can usually be exchanged include notebooks, file folders, paper packs, art supplies, rulers, calculators, and unopened printing supplies.
+
+Products that are usually not returnable include opened pens, opened correction tape, used erasers, cut paper, damaged items caused by the customer, and special order products.
+
+Refunds should be avoided when possible. Exchange with another product is preferred. If the shop owner approves a refund, the reason should be recorded.
+
+Stock Checking Process
+Fast-moving products should be checked at least twice per week. Examples include ball pens, gel pens, pencils, erasers, rulers, A4 paper, A5 notebooks, exam pads, glue sticks, and correction tape.
+
+Slow-moving or expensive products can be checked weekly or monthly. Examples include calculators, toner, ink cartridges, large art sets, and filing accessories.
+
+When checking stock, staff should compare shelf quantity with the system quantity. If there is a difference, staff should check recent sales, purchases, damaged goods, and manual notes before adjusting the record.
+
+Shop Owner Review
+The shop owner should review low-stock items, out-of-stock items, and high-priority reorder recommendations every week. During school season, review should be done more often because demand can change quickly.
+

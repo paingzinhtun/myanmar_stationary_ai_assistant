@@ -1,0 +1,52 @@
+Reorder Guidelines
+
+Purpose
+This document explains how the shop should decide which products to reorder and how much to buy.
+
+Main Reorder Rule
+A product should be reviewed for reorder when current stock is less than or equal to the reorder level. The reorder level is the minimum stock quantity the shop wants to keep before buying more.
+
+The shop should also review products that may run out before the next supplier delivery. If days of stock remaining is less than supplier lead time plus a safety buffer, the product should be considered for reorder.
+
+Safety Buffer
+The default safety buffer is 7 days. This means the shop tries to keep enough stock for supplier lead time plus one extra week.
+
+Use a higher safety buffer during busy school season, exam season, or before public holidays. Use a lower safety buffer for expensive products or slow-moving products.
+
+Recommended Order Quantity
+The basic reorder quantity can be estimated using this rule:
+
+recommended order quantity = target stock minus current stock
+
+Target stock should usually be the higher of:
+- two times the reorder level
+- about 30 days of average sales
+
+If the result is negative, the recommended order quantity should be zero.
+
+High Priority Reorder Items
+High priority items include products that are out of stock or products that sell quickly and are already low in stock.
+
+Examples of high priority products are A4 paper, A5 notebooks, ball pens, gel pens, pencils, erasers, exam pads, rulers, and correction tape during school season.
+
+Medium Priority Reorder Items
+Medium priority items are low in stock but not moving very fast. These should be checked before ordering. Staff should confirm shelf stock and recent demand.
+
+Low Priority Reorder Items
+Low priority items are close to reorder level but not urgent. These can be added to the next supplier order if cash flow is good or if the supplier has a discount.
+
+Slow-Moving Product Handling
+Slow-moving products should not be reordered automatically. If a product has very low sales in the last 30 days, the shop should check whether it is seasonal, overpriced, hidden on the shelf, or not popular with customers.
+
+Possible actions for slow-moving products:
+- Move the product to a better shelf position.
+- Bundle it with related items.
+- Offer a small discount.
+- Stop reordering after current stock is sold.
+- Ask customers or teachers if the product is still useful.
+
+School Season Demand
+Demand usually increases before school opening season and before exams. During these periods, the shop should increase stock for notebooks, pens, pencils, rulers, erasers, exam pads, art supplies, and school folders.
+
+Printing supplies and office supplies may not follow the same school season pattern. These should be ordered based on actual sales history and supplier lead time.
+

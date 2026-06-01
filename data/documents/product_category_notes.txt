@@ -1,0 +1,55 @@
+Product Category Notes
+
+Purpose
+This document explains useful business notes by product category. These notes help the shop owner understand demand, stock behavior, and reorder decisions.
+
+Writing
+Writing products include ball pens, gel pens, pencils, highlighters, markers, correction tape, and whiteboard markers. These products usually sell every day and should be checked often.
+
+Blue and black pens usually sell faster than red and green pens. Students often buy pencils, erasers, and rulers together. Correction tape can sell quickly before exams.
+
+Paper
+Paper products include A4 paper, notebooks, memo pads, sticky notes, graph paper, and exercise books. A4 paper and notebooks are important core products for the shop.
+
+Paper is bulky and can use a lot of storage space. The shop should reorder paper based on sales speed and available space. During school season, notebook demand increases strongly.
+
+Office Supplies
+Office supplies include staplers, staple pins, binder clips, paper clips, glue sticks, tape dispensers, scissors, and calculators. Some products sell regularly, while others sell slowly but have good margin.
+
+Staple pins, binder clips, paper clips, and glue sticks should be kept in enough quantity. Calculators are more expensive and should not be overstocked unless exam demand is expected.
+
+School Supplies
+School supplies include rulers, erasers, sharpeners, exam pads, geometry sets, compasses, and name labels. These products are very seasonal.
+
+Demand usually increases before school opening and before exams. Staff should watch these products closely during busy months because stockouts can cause lost sales.
+
+Art Supplies
+Art supplies include art paper, color pencils, crayons, water color, brushes, sketch books, and poster color. Demand can increase when schools give art projects.
+
+Art supplies can have many colors and sizes. The shop should avoid buying too many slow-moving variants unless customers ask for them.
+
+Filing
+Filing products include file folders, clear folders, ring binders, envelopes, document trays, and index dividers. These products are bought by students, teachers, offices, and small businesses.
+
+Clear folders and envelopes usually move faster than large document trays. Filing products should be kept visible because customers often buy them when they can compare sizes and colors.
+
+Accessories
+Accessories include pencil cases, ID card holders, lanyards, key tags, desk organizers, and book covers. These products may have fashion or color preference.
+
+The shop should test small quantities first. If a color or design does not sell, staff can move it to a better shelf position or offer a small discount.
+
+Exam Supplies
+Exam supplies include exam pads, 2B pencils, transparent rulers, clip boards, answer sheet folders, and student card holders. Demand rises before exam periods.
+
+The shop should prepare early for exams because students may buy these items urgently. Out-of-stock exam supplies can reduce customer trust.
+
+Printing Supplies
+Printing supplies include ink cartridges, toner refill, photo paper, laminating pouches, printer ribbon, and receipt rolls. These products can be expensive and should be monitored carefully.
+
+The shop should avoid overstocking printer-specific items unless there is regular demand. Unopened packaging is important for returns and exchanges.
+
+Gift and Packaging
+Gift and packaging products include gift paper, gift bags, ribbons, wrapping tape, paper bags, and greeting cards. Demand may increase around holidays, school events, birthdays, and donation events.
+
+These products depend on design and season. The shop should order small quantities first and reorder only popular designs.
+
